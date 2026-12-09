@@ -1,8 +1,1 @@
--keep class com.luck.picture.lib.** { *; }
--dontwarn com.yalantis.ucrop**
--keep class com.yalantis.ucrop** { *; }
--keep interface com.yalantis.ucrop** { *; }
-
--keep class com.shizq.bika.network.base.BaseResponse {*;}
--keep class com.shizq.bika.bean.** {*;}
--keep class com.shizq.bika.base.** {*;}
+# 应用级 R8 规则。各库模块自己的规则放在对应模块的 consumer-rules.pro 里。
